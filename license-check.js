@@ -130,7 +130,7 @@
       + '<div id="anpStep1">'
       + '<p class="anp-muted">Bu aləti istifadə etmək üçün bir dəfə qeydiyyatdan keç.</p>'
       + '<div id="anpFldName"><label>Ad Soyad</label><input id="anpName" type="text" placeholder="Ad Soyad"></div>'
-      + '<div id="anpFldWork"><label>İş yeri</label><input id="anpWork" type="text" placeholder="Məs. AN Psixoloji Mərkəzi"></div>'
+      + '<div id="anpFldWork"><label>İş yeri</label><input id="anpWork" type="text" placeholder="Məs. Psixoloji mərkəz"></div>'
       + '<label>Telefon nömrəsi</label><input id="anpPhone" type="tel" placeholder="+994 XX XXX XX XX">'
       + '<label id="anpPinLabel">PIN təyin et (min. 4 rəqəm)</label><input id="anpPin" type="password" maxlength="8" placeholder="••••">'
       + '<div class="anp-err" id="anpErr1"></div>'
